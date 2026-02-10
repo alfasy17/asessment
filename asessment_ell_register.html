@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lembaga saya</title>
+  </head>
+  <body>
+    <!-- style css -->
+    <link rel="stylesheet" href="asessment.css" />
+
+    <header>
+      <a href="#" class="Logo">Logo</a>
+      <nav>
+        <a href="#" class="active">Home</a>
+        <a href="#">News</a>
+        <a href="#">Contact</a>
+        <a href="#">About</a>
+      </nav>
+    </header>
+
+    <section class="container">
+      <h1>Formulir Pendaftaran</h1>
+      <form class="form" action="#">
+        <div class="input-box">
+          <label>Nama Lengkap</label>
+          <input type="text" placeholder="Masukan Nama Lengkap" required />
+        </div>
+        <div class="input-box">
+          <label>Email</label>
+          <input type="text" placeholder="Masukan Email" required />
+        </div>
+        <div class="colum">
+          <div class="input-box">
+            <label>Nomer Telepon</label>
+            <input
+              type="number"
+              placeholder="Masukan Nomer Telepon Anda"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <label>Tanggal Lahir</label>
+            <input
+              type="date"
+              placeholder="Masukan Tanggal Lahir Anda"
+              required
+            />
+          </div>
+        </div>
+        <div class="gender">
+          <h3>Jenis kelamin</h3>
+          <div class="gender-option">
+            <div class="gdr">
+              <input type="radio" id="pria" name="gender" checked />
+              <label for="pria">Pria</label>
+            </div>
+            <div class="gdr">
+              <input type="radio" id="wanita" name="gender" checked />
+              <label for="wanita">Wanita</label>
+            </div>
+          </div>
+        </div>
+        <div class="input-box addrees">
+          <label>Alamat</label>
+          <input
+            type="text"
+            placeholder="Masukan Alamat Lengkap Anda"
+            required
+          />
+        </div>
+        <div>
+          <button>Daftar</button>
+        </div>
+      </form>
+    </section>
+  </body>
+</html>
